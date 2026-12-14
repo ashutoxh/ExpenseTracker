@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Expense Tracker</title>
+  <rect width="64" height="64" rx="16" fill="#73e4b4"/>
+  <path d="M21 19H44 M20 32H35 M20 45H43" stroke="#0b211a" stroke-width="8" stroke-linecap="round"/>
+</svg>

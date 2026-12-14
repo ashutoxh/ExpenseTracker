@@ -1,0 +1,141 @@
+.file-page,
+.file-page .card,
+.file-page .card-header > * {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.file-page .card-header {
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 0;
+}
+
+.file-page .select {
+  max-width: 100%;
+}
+
+.file-page .file-picker {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  padding: 24px 16px;
+}
+
+.file-picker input[type="file"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-picker svg,
+.file-picker strong span {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.file-picker:focus-within,
+.file-table:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.file-caption {
+  font-size: var(--type-label);
+  line-height: 1.45;
+  margin-top: 3px;
+}
+
+.file-page .file-table {
+  max-height: 56vh;
+}
+
+.file-page .file-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  z-index: 1;
+}
+
+.file-page .data-table {
+  font-variant-numeric: tabular-nums;
+}
+
+.file-page .file-nowrap,
+.file-actions {
+  white-space: nowrap;
+}
+
+.file-page .file-actions {
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+}
+
+.file-page .data-table td:first-child,
+.file-page .data-table td:nth-child(2) {
+  overflow-wrap: normal;
+}
+
+.file-page .data-table td:first-child {
+  min-width: 6rem;
+}
+
+.file-page .data-table td:first-child > strong,
+.file-page .data-table td:first-child > .file-caption {
+  overflow-wrap: anywhere;
+}
+
+.file-page summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.file-metrics,
+.file-accounts {
+  display: grid;
+  margin: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.file-metrics dt {
+  color: var(--text-muted);
+  font-size: var(--type-label);
+}
+
+.file-metrics dd {
+  margin: 4px 0 0;
+  font-weight: 700;
+  font-size: var(--type-heading);
+}
+
+.file-account {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.file-account span::first-letter {
+  text-transform: uppercase;
+}
+
+@media (max-width: 850px) {
+  .file-metrics,
+  .file-accounts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .file-page .data-table {
+    min-width: 38rem;
+  }
+}

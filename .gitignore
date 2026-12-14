@@ -1,0 +1,38 @@
+# Raw user statements and local samples — NEVER commit
+_samples/
+*.pdf
+*.qfx
+*.ofx
+*.csv
+!backend/tests/fixtures/**
+
+# Local runtime data and databases
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Python environments and caches
+.venv/
+backend/.venv/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node & Frontend build/test outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+.DS_Store
